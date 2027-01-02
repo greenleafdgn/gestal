@@ -8,7 +8,6 @@
   "start_url": "./",
   "display": "fullscreen",
   "display_override": ["fullscreen", "standalone", "minimal-ui"],
-  "orientation": "portrait",
   "background_color": "#bfc1c2",
   "theme_color": "#bfc1c2",
   "icons": [
