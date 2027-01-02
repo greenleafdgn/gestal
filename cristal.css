@@ -341,3 +341,6 @@ body #insV .num{left:14px;top:14px;background:var(--luz,url(cristal/pieza-gota.w
 .apaisada body>.col>.abajo{grid-area:7/1/8/3;position:static}
 .apaisada .abajo::before{display:none}
 .apaisada .abajo footer{padding-top:6px}
+/* El nombre con la versión, siempre en una línea, también en móviles estrechos (Julio, 2-1-2027) */
+.credit .lk{white-space:nowrap}
+@media(max-width:345px){.credit{font-size:.76rem;column-gap:6px}}
